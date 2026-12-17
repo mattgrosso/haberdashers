@@ -1,6 +1,6 @@
 {
   "name": "haberdashers",
-  "version": "0.1.0",
+  "version": "1.0.75",
   "private": true,
   "scripts": {
     "update-version": "node src/assets/javascript/version.js",
@@ -27,7 +27,7 @@
     "@vitejs/plugin-vue": "6.0.9",
     "dotenv": "^16.4.7",
     "sass": "^1.83.4",
-    "vite": "7.3.7"
+    "vite": "7.3.8"
   },
   "resolutions": {
     "source-map-js": "^1.2.2",
