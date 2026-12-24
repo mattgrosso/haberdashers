@@ -1,6 +1,6 @@
 {
   "name": "haberdashers",
-  "version": "1.0.75",
+  "version": "1.0.79",
   "private": true,
   "scripts": {
     "update-version": "node src/assets/javascript/version.js",
@@ -11,17 +11,17 @@
   },
   "dependencies": {
     "@popperjs/core": "^2.11.8",
-    "axios": "^1.7.9",
+    "axios": "^1.22.0",
     "bootstrap": "^5.3.3",
     "bootstrap-icons": "^1.11.3",
     "chart.js": "^4.4.7",
     "firebase": "^12",
+    "lodash": "^4.17.23",
     "vue": "^3.5.43",
     "vue-chartjs": "^5.3.2",
     "vue-router": "^4.5.0",
     "vuedraggable": "^4.1.0",
-    "vuex": "^4.0.0",
-    "lodash": "^4.17.23"
+    "vuex": "^4.0.0"
   },
   "devDependencies": {
     "@vitejs/plugin-vue": "6.0.9",
